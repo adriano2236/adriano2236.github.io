@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfólio | Adriano Almeida</title>
+    <title>Adriano Almeida | Front-End Developer</title>
 
     <!-- Fonte -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -122,6 +122,22 @@
         text-decoration: none;
         box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
       }
+
+       .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+        transition: 0.2s;
+      }
+
+       .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 18px 35px rgba(0,0,0,0.12);
+        transition: 0.2s;
+      }
+
+       .btn {
+        cursor: pointer;
+      }
     </style>
   </head>
 
@@ -134,45 +150,45 @@
 
     <!-- SOBRE -->
     <section>
-      <h2>Sobre mim</h2>
-      <p class="sobre">
-       Estudante de Front-End especializado em React, JavaScript, HTML e CSS.
-       Desenvolvo sites modernos, responsivos e focados em aplicações reais,
-       com código limpo, boa performance e experiência profissional.
-      </p>
+     <h2>About Me</h2>
+     <p class="sobre">
+     Front-End Developer focused on React, JavaScript, HTML and CSS.
+     I build modern, fast and fully responsive websites with clean code,
+     good performance and real-world application focus.
+     </p>
     </section>
 
     <!-- PROJETOS -->
     <section>
-      <h2>Projetos</h2>
+      <h2>Projects</h2>
 
       <div class="container">
         <!-- Projeto 1 -->
         <div class="card">
-          <h3>🏡 Caltack Urbanizadora</h3>
-          <p>Site responsivo para loteamentos e empreendimentos urbanos.</p>
+         <h3>🏡 Caltack Urban Development</h3>
+         <p>Responsive website for real estate and urban development company.</p>
          <a
             class="btn"
             href="https://adriano2236.github.io/caltack-urbanizadora/"
             target="_blank"
           >
-           Ver Projeto
+           Live Demo
          </a>
         </div>
 
        <!-- Projeto 2 -->
       <div class="card">
-       <h3>🏗️ Caltack Construtora (React)</h3>
+       <h3>🏗️ Caltack Construction (React)</h3>
        <p>
-        Site institucional completo desenvolvido em React, com navegação dinâmica,
-        galeria de imagens, layout responsivo e design profissional.
+       Full institutional website built with React, dynamic navigation,
+       image gallery, responsive layout and professional design.
        </p>
        <a
         class="btn"
         href="https://adriano2236.github.io/caltack-construcao/"
         target="_blank"
        >
-    Ver Site
+     Live Demo
   </a>
 </div>
 
@@ -180,19 +196,37 @@
 
         <!-- Projeto 3 -->
         <div class="card">
-          <h3>📊 Dashboard React</h3>
-          <p>Painel administrativo desenvolvido em React com layout responsivo e navegação dinâmica.</p>
-          <a class="btn" href="#" target="_blank">Ver Projeto</a>
+          <h3>📊 React Dashboard</h3>
+          <p>Admin dashboard built with React, responsive layout and dynamic navigation.</p>
+          <a class="btn" href="#" target="_blank">View Project</a>
         </div>
 
         <!-- Projeto 4 -->
         <div class="card">
           <h3>💻 Projeto 4</h3>
           <p>Em desenvolvimento.</p>
-          <a class="btn" href="#" target="_blank">Ver Projeto</a>
+          <a class="btn" href="#" target="_blank">View Project</a>
         </div>
       </div>
     </section>
+
+   <section id="contact">
+    <h2>Contact</h2>
+    <div class="container">
+      <div class="card">
+        <h3>Let's work together</h3>
+        <p>If you need a modern, fast and professional website, contact me.</p>
+
+        <a class="btn" href="mailto:adriano30almeida@gmail.com">
+          Email Me
+        </a>
+
+        <a class="btn" href="https://wa.me/5554992361064" target="_blank">
+         WhatsApp
+       </a>
+     </div>
+   </div>
+ </section>
 
     <!-- FOOTER -->
     <footer>© 2026 - Portfólio Adriano Almeida</footer>
@@ -207,6 +241,7 @@
     </a>
   </body>
 </html>
+
 
 
 
