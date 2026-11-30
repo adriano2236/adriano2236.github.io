@@ -42,9 +42,6 @@ function updateThemeLabel() {
 function applyLanguage(value) {
   const english = value === 'en';
   root.lang = english ? 'en' : 'pt-BR';
-  document.title = english
-    ? 'Adriano Almeida · Front-end Developer'
-    : 'Adriano Almeida · Desenvolvedor front-end';
   language.setAttribute('aria-label', english ? 'Mudar para português' : 'Switch to English');
   language.title = language.getAttribute('aria-label');
 
