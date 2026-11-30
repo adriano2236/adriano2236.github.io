@@ -19,13 +19,17 @@ function savePreference(key, value) {
   }
 }
 
-const translations = [...document.querySelectorAll('[data-en], [data-label-en]')].map(element => {
-  const isLabel = element.hasAttribute('data-label-en');
+const translations = [...document.querySelectorAll('[data-en], [data-label-en], [data-href-en], [data-content-en]')].map(element => {
+  const { en, labelEn, hrefEn, contentEn } = element.dataset;
+  const attribute = labelEn !== undefined ? 'aria-label'
+    : hrefEn !== undefined ? 'href'
+    : contentEn !== undefined ? 'content'
+    : null;
   return {
     element,
-    isLabel,
-    pt: isLabel ? element.getAttribute('aria-label') : element.textContent,
-    en: isLabel ? element.dataset.labelEn : element.dataset.en,
+    attribute,
+    pt: attribute ? element.getAttribute(attribute) : element.textContent,
+    en: en ?? labelEn ?? hrefEn ?? contentEn,
   };
 });
 
@@ -45,9 +49,9 @@ function applyLanguage(value) {
   language.setAttribute('aria-label', english ? 'Mudar para português' : 'Switch to English');
   language.title = language.getAttribute('aria-label');
 
-  for (const { element, isLabel, pt, en } of translations) {
+  for (const { element, attribute, pt, en } of translations) {
     const text = english ? en : pt;
-    if (isLabel) element.setAttribute('aria-label', text);
+    if (attribute) element.setAttribute(attribute, text);
     else element.textContent = text;
   }
 
